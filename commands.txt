@@ -1,0 +1,1 @@
+npx tsx create-memory.ts
